@@ -24,7 +24,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     buffer = ""
     try:
         with client.messages.stream(
-            model="claude-3-5-sonnet-20241022",
+            model="claude-opus-4-6",
             messages=[{"role": "user", "content": user_msg}],
             max_tokens=4096
         ) as stream:
